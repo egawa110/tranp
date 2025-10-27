@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\Users\GA2B\Desktop\tranp\トランプベース配布\トランプベース配布\DXLibtest\main.cpp(29,6): warning C4101: 'map': ローカル変数は 1 度も使われていません。
+C:\Users\GA2B\Desktop\tranp\トランプベース配布\トランプベース配布\DXLibtest\main.cpp(31,6): warning C4101: 'mapy': ローカル変数は 1 度も使われていません。
+C:\Users\GA2B\Desktop\tranp\トランプベース配布\トランプベース配布\DXLibtest\main.cpp(30,6): warning C4101: 'mapx': ローカル変数は 1 度も使われていません。
+  DXLibtest.vcxproj -> C:\Users\GA2B\Desktop\tranp\トランプベース配布\トランプベース配布\x64\Debug\DXLibtest.exe
